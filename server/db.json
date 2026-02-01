@@ -1,0 +1,25 @@
+{
+  "posts": [
+    {
+      "postId": 1,
+      "id": 1,
+      "title": "post 1",
+      "body": "Corpo do post 1"
+    },
+    {
+      "id": "0b19",
+      "title": "Post teste",
+      "body": "texto de corpo"
+    },
+    {
+      "id": "a9c4",
+      "title": "Post teste",
+      "body": "texto de corpo"
+    },
+    {
+      "id": "ebbe",
+      "title": "Post teste",
+      "body": "texto de corpo"
+    }
+  ]
+}
